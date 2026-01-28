@@ -1,0 +1,19 @@
+.app-container { max-width: 500px; margin: 50px auto; font-family: 'Inter', sans-serif; }
+form { display: flex; gap: 10px; }
+input[type="text"] { flex: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+
+.task-list { list-style: none; padding: 0; }
+.task-list li { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+  padding: 12px; 
+  border-bottom: 1px solid #eee;
+  background: white;
+}
+
+.task-content { display: flex; align-items: center; gap: 10px; cursor: pointer; }
+.completed span { text-decoration: line-through; color: #888; }
+
+.delete-btn { background: #ff4d4f; color: white; border: none; padding: 5px 10px; border-radius: 4px; }
+.delete-btn:hover { background: #cf1322; }
